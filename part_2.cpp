@@ -4,7 +4,9 @@
 #include <cmath>
 
 int main() {
-    double a, b, c;
+    double a = 0;
+    double b = 0;
+    double c = 0;
 
     std::cout << "Enter the length of the first side (a): ";
     std::cin >> a;
